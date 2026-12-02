@@ -1,0 +1,33 @@
+{
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.26.0"
+  },
+  "name": "api-mysql2",
+  "version": "0.0.1",
+  "description": "API Project MYSQL2",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "api",
+    "mysql2"
+  ],
+  "author": "totalox <totalodev@outlook.com> (https://totalo.fun/)",
+  "license": "MIT",
+  "type": "module"
+}
